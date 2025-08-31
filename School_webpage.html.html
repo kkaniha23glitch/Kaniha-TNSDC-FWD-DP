@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>School Management Page</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f9f9f9;
+        }
+        h1, h2 {
+            color: #2c3e50;
+			text-align: center;
+        }
+        table {
+            width: 70%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+            background-color: white;
+        }
+        table, th, td {
+            border: 1px solid #444;
+        }
+        th, td {
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background-color: #3498db;
+            color: white;
+        }
+        form {
+            width: 70%;
+            background-color: white;
+            padding: 20px;
+            border: 1px solid #ccc;
+            border-radius: 8px;
+        }
+        label {
+            display: block;
+            margin-top: 12px;
+            font-weight: bold;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin-top: 6px;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+        }
+        input[type="submit"] {
+            background-color: #3498db;
+            color: white;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 15px;
+            border: none;
+        }
+        input[type="submit"]:hover {
+            background-color: #217dbb;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>School Management System</h1>
+
+    <!-- Student Marks Table -->
+    <h2>Student Marks Record</h2>
+    <table>
+        <tr>
+            <th>Roll No</th>
+            <th>Name</th>
+            <th>Subject</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>101</td>
+            <td>Alice</td>
+            <td>Math</td>
+            <td>85</td>
+        </tr>
+        <tr>
+            <td>102</td>
+            <td>Rika</td>
+            <td>Science</td>
+            <td>92</td>
+        </tr>
+        <tr>
+            <td>103</td>
+            <td>Bhavani</td>
+            <td>English</td>
+            <td>78</td>
+        </tr>
+        <tr>
+            <td>104</td>
+            <td>Bhagya</td>
+            <td>History</td>
+            <td>88</td>
+        </tr>
+    </table>
+
+    <!-- Student Registration Form -->
+    <h2>Student Registration Form</h2>
+    <form>
+        <label for="rollno">Roll Number:</label>
+        <input type="text" id="rollno" name="rollno" required>
+
+        <label for="name">Full Name:</label>
+        <input type="text" id="name" name="name" required>
+
+        <label for="class">Class:</label>
+        <select id="class" name="class">
+            <option value="6">Class 6</option>
+            <option value="7">Class 7</option>
+            <option value="8">Class 8</option>
+            <option value="9">Class 9</option>
+            <option value="10">Class 10</option>
+        </select>
+
+        <label for="subject">Preferred Subject:</label>
+        <input type="text" id="subject" name="subject">
+
+        <label for="address">Address:</label>
+        <textarea id="address" name="address" rows="3"></textarea>
+
+        <input type="submit" value="Register Student">
+    </form>
+
+</body>
+</html>
